@@ -1,0 +1,40 @@
+======================================================================
+RAPPORT DE COMPARAISON DES MÉTHODES D'EXTRACTION
+======================================================================
+
+1. ENTITÉS NOMMÉES
+----------------------------------------------------------------------
+             Method  Total  Unique  Time (s)       Model
+     SpaCy Baseline  49044   19125      0.10  Rule-based
+   SpaCy + Cleaning  36908    5435    289.21  Rule-based
+          Flair NER  32853   13602    102.80  BiLSTM-CRF
+Transformers (BERT)  25978   11851     25.77 Transformer
+        Regex-based  17989    9911      0.15  Rule-based
+    Ensemble (Vote)  99428   16479    427.58    Combined
+
+Analyse:
+  • Meilleure couverture: SpaCy Baseline (19125 entités uniques)
+  • Plus rapide: SpaCy Baseline (0.1s)
+  • Recommandation: Ensemble pour qualité, SpaCy pour vitesse
+
+2. ACRONYMES
+----------------------------------------------------------------------
+        Method  Acronyms  Pairs  Time (s)       Type
+Pattern Simple         0      0      0.07 Rule-based
+ Bidirectional        94    109      0.22 Rule-based
+     NLP-based       138    196      0.51        NLP
+     ML-Scored       164    310      0.06         ML
+ Edit Distance       109    132      0.07 Similarity
+      Ensemble       165     86      0.81   Combined
+
+3. RELATIONS
+----------------------------------------------------------------------
+    Method  Relations  Time (s)
+  Patterns        571      0.06
+Dependency       2912      0.13
+    Hearst        146      0.08
+
+4. ANALYSE TEMPORELLE
+----------------------------------------------------------------------
+Temps total d'extraction: 937.29s
+

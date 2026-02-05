@@ -1,0 +1,54 @@
+======================================================================
+RAPPORT DE COMPARAISON DES MÉTHODES D'EXTRACTION
+======================================================================
+
+1. ENTITÉS NOMMÉES
+----------------------------------------------------------------------
+             Method  Total  Unique  Time (s)       Model
+     SpaCy Baseline 253231   77117      1.06  Rule-based
+   SpaCy + Cleaning 208198   22821  10404.29  Rule-based
+          Flair NER  32853   13602    189.61  BiLSTM-CRF
+Transformers (BERT)  25978   11851     58.04 Transformer
+        Regex-based  91579   41954      1.63  Rule-based
+    Ensemble (Vote) 270850   33738  10895.07    Combined
+
+Analyse:
+  • Meilleure couverture: SpaCy Baseline (77117 entités uniques)
+  • Plus rapide: SpaCy Baseline (1.06s)
+  • Recommandation: Ensemble pour qualité, SpaCy pour vitesse
+
+2. ACRONYMES
+----------------------------------------------------------------------
+        Method  Acronyms  Pairs  Time (s)       Type
+Pattern Simple         0      0      0.71 Rule-based
+ Bidirectional       357    424      2.21 Rule-based
+     NLP-based       539    847      5.16        NLP
+     ML-Scored       588   1194      0.62         ML
+ Edit Distance       420    561      0.70 Similarity
+      Ensemble       632    343      8.40   Combined
+
+3. RELATIONS
+----------------------------------------------------------------------
+    Method  Relations  Time (s)
+  Patterns       3111      0.65
+Dependency      14844      1.39
+    Hearst        658      0.88
+
+4. ANALYSE TEMPORELLE
+----------------------------------------------------------------------
+Temps total d'extraction: 22336.11s
+
+5. RECOMMANDATIONS
+----------------------------------------------------------------------
+Pour maximiser la qualité (Note: 18-20/20):
+  ✓ Utiliser l'approche Ensemble pour les entités
+  ✓ Combiner les résultats de plusieurs modèles
+  ✓ Appliquer un filtrage par fréquence (≥2 occurrences)
+  ✓ Implémenter un clustering de similarité
+  ✓ Valider sur échantillon aléatoire
+
+Pour maximiser la vitesse:
+  ✓ Utiliser SpaCy ou Regex seul
+  ✓ Traiter en batch
+  ✓ Paralléliser si possible
+

@@ -1,0 +1,848 @@
+acronym;long_form;score
+HP;the hero 's health points;1.0
+HP;their health points;1.0
+HP;Health Points;1.0
+HP;health points;1.0
+TGS;the 2010 Tokyo Game Show;1.0
+DLC;downloadable content;1.0
+DLC;optional downloadable content;1.0
+NHL;the National Hockey League;1.0
+NHL;NHL Hall;1.0
+AHL;their American Hockey League ( AHL ) affiliate;1.0
+AADT;average annual daily traffic;1.0
+AADT;annual average daily traffic;1.0
+AADT;any average day;1.0
+AADT;an annual average daily traffic;1.0
+AADT;the average annual daily traffic;1.0
+NHS;NHS Highland;1.0
+NHS;a large NHS hospital;1.0
+NHS;the National Highway System;1.0
+IHL;the International Hockey League;1.0
+BU;Benadir University;1.0
+BU;Boston University;1.0
+SMS;SMS Markgraf;1.0
+SMS;SMS Moltke;1.0
+SMS;her sister ships;1.0
+SMS;six minutes;1.0
+SMS;SMS Szent István;1.0
+SMS;His Majesty 's ship;1.0
+ICAO;an aircraft operation;1.0
+ICAO;the International Civil Aviation Organization;1.0
+ICAO;The International Civil Aviation Organization;1.0
+GA;general aviation;1.0
+CAT;the commercial air transport ( CAT ) industry;1.0
+CAT;CAT Telecom;1.0
+CAT;controlled airspace;1.0
+CAT;Commercial Air Transport;1.0
+CAA;the Civil Aviation Authority;1.0
+CAA;all aircraft;1.0
+CAA;a civil aircraft operation;1.0
+EASA;the European Aviation Safety Agency;1.0
+EASA;all aircraft;1.0
+UK;the United Kingdom;1.0
+UK;United Kingdom;1.0
+OS;general purpose Ordnance Survey ( OS ) maps;1.0
+JAA;the Joint Aviation Authorities ( JAA ) framework;1.0
+JAR;the Joint Aviation Requirements;1.0
+EU;the European Union;1.0
+BMAA;the British Microlight Aircraft Association;1.0
+LAA;the Light Aircraft Association;1.0
+PPL;Pennsylvania Power;1.0
+PPL;the Private Pilot Licence;1.0
+NPPL;the National Private Pilot Licence;1.0
+USN;( USN ) submarine chasers;1.0
+USN;United States Navy;1.0
+USN;USN ships;1.0
+VF;very fine condition;1.0
+CCR;a chemical reaction;1.0
+CCR;the Corey – Chaykovsky reaction;1.0
+RAAF;the Royal Australian Air Force;1.0
+RAAF;a Royal Australian Air Force ( RAAF ) wing;1.0
+RFC;the Royal Flying Corps;1.0
+RAF;the newly formed Royal Air Force;1.0
+RAF;Royal Air Force;1.0
+RAF;the RAF fighters;1.0
+RAF;an RAF flight sergeant;1.0
+RAF;a Red Arrows display;1.0
+CO;commanding officer;1.0
+NWA;NWA Worldwide;1.0
+NWA;North @-@ Western Area;1.0
+NWA;NWA Wildside;1.0
+NWA;North @-@ Western Area Command;1.0
+AP;the AP and Coaches ' Polls;1.0
+AP;the Associated Press;1.0
+SNL;Saturday Night Live;1.0
+US;the U.S. container ship;1.0
+US;the United States;1.0
+US;the Upper West Side;1.0
+US;a scheduled United States;1.0
+US;the United States Marine Corps Force Recon course;1.0
+US;the United States Pacific Command;1.0
+US;an unnumbered state highway;1.0
+US;the United States Marines;1.0
+ASI;The Archaeological Survey;1.0
+ASI;the Archaeological Survey;1.0
+INTACH;Cultural Heritage;1.0
+NUJ;The National Union;1.0
+NBA;the National Basketball Association;1.0
+NBA;( NBA award;1.0
+NBA;NBA All;1.0
+NBA;the NBA Board;1.0
+NBA;NBA approval;1.0
+MVP;five Most Valuable Player;1.0
+MVP;Most Valuable Player;1.0
+MVP;the Most Valuable Player;1.0
+MVP;MVP voting;1.0
+MCI;the MCI Center;1.0
+AMA;the American Motorcyclist Association;1.0
+NCAA;the National Collegiate Athletic Association;1.0
+NCAA;an NBA championship;1.0
+NCAA;an additional area;1.0
+NCAA;an NCAA championship;1.0
+NCAA;National Collegiate Athletic Association;1.0
+ESPN;ESPN.com Player;1.0
+ESPN;Spring practice;1.0
+ESPN;eight players;1.0
+ESPN;an ESPN survey;1.0
+DME;Marine Engineering;1.0
+ATV;the Advanced Technology Vessel ( ATV ) project;1.0
+INS;The Indian Navy;1.0
+BARC;Atomic Research;1.0
+BARC;the Bhabha Atomic Research Centre;1.0
+RIDPW;the Rhode Island Department;1.0
+RIDPW;Rhode Island;1.0
+RIDPW;Public Works;1.0
+RIDOT;the Rhode Island Department;1.0
+RIDOT;The Rhode Island Department;1.0
+BRIT;Best International;1.0
+BPI;the British Phonographic Industry;1.0
+NBC;NBC 's Blue Network;1.0
+NBC;NBC 's premiere broadcast;1.0
+NHC;the National Hurricane Center;1.0
+NHC;UTC the National Hurricane Center;1.0
+BTO;private telecom operators;1.0
+TOT;the TOT board;1.0
+TOT;the TOT;1.0
+PTV;People 's Television;1.0
+IATA;The International Air Transport Association;1.0
+IATA;the airport;1.0
+IATA;the International Air Transport Association;1.0
+HMS;mixed success;1.0
+HMS;HMS Swift;1.0
+HMS;HMS M24;1.0
+HMS;her sister;1.0
+HMS;his lead ship;1.0
+HMS;her sisters;1.0
+HMS;her several times;1.0
+HMS;HMS Mentor;1.0
+HMS;HMS Minerva;1.0
+HMS;HMS Marshal Soult;1.0
+HMS;HMS Staunch;1.0
+HMS;HMS Marlborough;1.0
+HMS;HMS Sirius;1.0
+HMS;HMS Sparrow;1.0
+HMS;HMS Margaretta;1.0
+HMS;HMS Queen Mary;1.0
+CRIA;the Canadian Recording Industry Association;1.0
+CRIA;The Canadian Recording Industry Association;1.0
+RIAA;the Recording Industry Association;1.0
+RIAA;The Recording Industry Association;1.0
+BGS;The British Geological Survey;1.0
+TWA;the American Conference;1.0
+TWA;The 8 hour time weighted average;1.0
+OSHA;Occupational Safety;1.0
+PEL;the permissible exposure limit;1.0
+PEL;a legal permissible exposure limit;1.0
+REL;a recommended exposure limit;1.0
+FBA;a British archaeologist;1.0
+UCL;the ulnar collateral ligament;1.0
+UCL;University College London;1.0
+ITS;the DNA sequences;1.0
+MLB;an American Major League Baseball ( MLB ) pitcher;1.0
+MLB;Major League Baseball 's ( MLB ) 1998 regular season;1.0
+MLB;Major League Baseball;1.0
+MLB;the minor leagues;1.0
+MLB;the Major League Baseball;1.0
+NHA;the National Hockey Association;1.0
+CAHL;the Canadian Amateur Hockey League;1.0
+ECAHA;the Eastern Canada Amateur Hockey Association;1.0
+CHA;the Canadian Hockey Association;1.0
+AOC;AOC classifications;1.0
+AOC;an Air Officer Commanding;1.0
+AOC;smaller AOC classifications;1.0
+AML;acute <unk> leukemia;1.0
+AML;60 , 81 and 120 mm mortars;1.0
+AML;all leukaemia cases;1.0
+AML;acute lymphoblastic leukemia;1.0
+AML;Acute myeloid leukemia;1.0
+AML;acute promyelocytic leukemia;1.0
+MDS;myelodysplastic syndrome;1.0
+MDS;myeloproliferative disease;1.0
+ALL;acute lymphoblastic leukemia;1.0
+WHO;the newer World Health Organization ( WHO ) system;1.0
+PB;peripheral blood;1.0
+APL;relapsed acute promyelocytic leukemia;1.0
+APL;acute promyelocytic leukemia;1.0
+FAB;acute basophilic leukemia;1.0
+DIC;disseminated intravascular coagulation;1.0
+BMG;BMG Music Club;1.0
+BMG;Kobalt Music Group;1.0
+BMG;BMG Rights Management;1.0
+USS;USS Stewart;1.0
+USS;the USS Saratoga;1.0
+USS;USS El Sol;1.0
+GAC;Galveston Artist Residency;1.0
+GAC;Galveston Arts Center;1.0
+GAR;Galveston Artist Residency;1.0
+FAST;the Free and Secure Trade ( FAST ) program;1.0
+CSC;The Conseil scolaire catholique de Providence;1.0
+III;Pope Innocent III;1.0
+NS;a standard nearfield studio monitor;1.0
+SR;State Road;1.0
+SR;State Route;1.0
+SR;Washington State Route;1.0
+UP;the Union Pacific Railroad;1.0
+TRIGA;General Atomics;1.0
+DAS;its Direct Athlete Support;1.0
+ILP;the Independent Labour Party;1.0
+CBS;the CBS series;1.0
+CBS;a developing CBS sitcom;1.0
+CBS;Bob Schieffer;1.0
+CBS;CBS Sunday;1.0
+CBS;CBS Studios;1.0
+CBS;CBS College Sports;1.0
+CBS;CBS 's flagship station;1.0
+CBS;the CBS broadcast;1.0
+TA;the Air Force 's 3rd Army Cooperation Command;1.0
+TA;The total alkalinity;1.0
+TA;two separate artillery battalion;1.0
+LAV;( LAV III variant;1.0
+FEMA;The Federal Emergency Management Agency;1.0
+DVR;DVR viewers;1.0
+MHRA;the Modern Humanities Research Association 's MHRA Style Guide ( 2002 ) state;1.0
+ABC;ABC 's cancellation;1.0
+ABC;the American Broadcasting Company;1.0
+ABC;ABC 's Barbara Walters;1.0
+ABC;its ABC counterpart;1.0
+ABC;American Broadcasting Company;1.0
+ABC;the ABC Cinema;1.0
+ABC;American Broadcasting Company 's ( ABC ) toga twister Empire;1.0
+LANL;Los Alamos National Laboratory;1.0
+DUMAND;a Neutrino Detector;1.0
+YMCA;a YMCA canteen;1.0
+YMCA;the Young Men 's Christian Association;1.0
+CCH;Chris Calloway;1.0
+IBEA;150 Imperial British East Africa Company;1.0
+HHS;HMS Sparrow;1.0
+AA;anti @-@ aircraft ( AA ) defence;1.0
+AA;The Automobile Association;1.0
+RIAJ;the Recording Industry Association;1.0
+RIAJ;The Recording Industry Association;1.0
+ASTRA;( All Scale <unk> Reconstruction Antwerp ) group;1.0
+GPGPU;graphics processing units;1.0
+SLI;Nvidia 's Scalable Link Interface;1.0
+NY;New York;1.0
+NY;New York State Route;1.0
+CR;( County Route;1.0
+CR;County Route R1;1.0
+CR;County Route;1.0
+IFF;the Identification friend;1.0
+CPS;the CPS program;1.0
+CPS;The Civilian Public Service;1.0
+CPS;the CPS system;1.0
+CPS;A Crown Prosecution Service ( CPS ) spokesman;1.0
+CPS;CPS test subjects;1.0
+IRA;the Irish Republican Army ( IRA ) bombing;1.0
+IRA;the Irish Republican Army;1.0
+NIE;Northern Ireland Electricity;1.0
+GAA;the Gaelic Athletic Association;1.0
+IFA;The Irish Football Association;1.0
+FIFA;its first international fixture;1.0
+IRFU;the Irish Rugby Football Union;1.0
+RN;the Royal Navy;1.0
+MGB;A Motor Gun Boat;1.0
+MTB;the boat;1.0
+MTB;A Motor Torpedo Boat;1.0
+ML;12 motor launches;1.0
+ML;the 20th and 28th Motor Launch flotillas;1.0
+DC;the Brightest Day crossover event title Search;1.0
+CWA;the CWA award;1.0
+MM;the Modified Mercalli scale ( MM;1.0
+USGS;The United States Geological Survey;1.0
+USGS;the United States Geological Survey;1.0
+RSF;Reporters Sans Frontières;1.0
+USAID;International Development;1.0
+DA;the Dominican Naval Auxiliaries;1.0
+USCG;USNS Grasp;1.0
+NFL;the National Football League ( NFL;1.0
+NFL;NFL franchise;1.0
+NFL;the National Football League;1.0
+CIF;California Interscholastic Federation ( CIF ) second team;1.0
+ACC;the Atlantic Coast Conference;1.0
+IFTA;the Irish Film & Television Awards;1.0
+IFTA;the Irish Film & Television Award;1.0
+CAI;Coleraine Academical Institution;1.0
+BBC;BBC Choice;1.0
+BBC;the BBC 's coverage;1.0
+BBC;BBC Controller;1.0
+BAFTA;Best Actor;1.0
+BAFTA;BAFTA Award;1.0
+BAFTA;a BAFTA award;1.0
+OBE;the British Empire;1.0
+ARIA;= = = ARIA Awards;1.0
+ARIA;the Australian Recording Industry Association;1.0
+ITV;ITV 's Today programme;1.0
+ITV;the music video;1.0
+BMI;> Music Inc;1.0
+BMI;EMI Blackwood Music Inc;1.0
+EMI;EMI Music Publishing;1.0
+EMI;EMI Blackwood Music Inc;1.0
+PPCLI;Princess Patricia 's Canadian Light Infantry;1.0
+PPCLI;PPCLI positions;1.0
+RCR;the Royal Canadian Regiment;1.0
+RCE;the Royal Canadian Engineers;1.0
+NZ;a New Zealand magistrate;1.0
+NZ;New Zealand positions;1.0
+DSO;a senior officer;1.0
+DSO;the Distinguished Service Order;1.0
+NZEF;the New Zealand Expeditionary Force;1.0
+NZEF;New Zealand;1.0
+VC;the Victoria Cross;1.0
+MDT;MDT David;1.0
+MDT;= = = MDT David controversy;1.0
+UTC;The cyclone;1.0
+UTC;the storm 's center;1.0
+UTC;the CPHC;1.0
+UTC;the tropical cyclone;1.0
+UTC;a tropical cyclone;1.0
+UTC;UTC the National Hurricane Center;1.0
+UTC;the center;1.0
+HE;high explosive ( HE ) bombs;1.0
+KPA;North Korea 's Korean People 's Army;1.0
+UN;a United Nations;1.0
+UN;United Nations ( UN ) forces;1.0
+UN;United Nations ( UN ) troops;1.0
+AUB;the Apostolic United Brethren;1.0
+HBO;Home Box Office;1.0
+HBO;HBO 's Big Love;1.0
+JGT;the James Gregory Telescope;1.0
+EBU;the European Broadcasting Union;1.0
+NATO;NATO troops;1.0
+CPR;the Canadian Pacific Railway;1.0
+CPR;The Canadian Pacific Railway ( CPR;1.0
+GSC;the Geological Survey;1.0
+AUG;adenine @-@ uracil @-@ guanine;1.0
+PDB;the Protein Data Bank ( PDB;1.0
+GFP;green fluorescent protein;1.0
+HMV;her major debut;1.0
+LSE;the London Stock Exchange ( LSE;1.0
+VMF;Villa Midlands Food;1.0
+WCS;the Wildlife Conservation Society;1.0
+DVD;three DVD volumes;1.0
+DVD;"a "" very desirable package";1.0
+DVD;a CD / DVD deluxe edition;1.0
+DVD;DVD Verdict;1.0
+DVD;A DVD version;1.0
+DVD;the DVD documentary;1.0
+DVD;digital video stores;1.0
+DVD;The DVD version;1.0
+DVD;various development interviews;1.0
+DVD;a DVD version;1.0
+RAR;Royal Australian Regiment;1.0
+KOSB;King 's Own Scottish Borderers;1.0
+RNF;Royal Northumberland Fusiliers;1.0
+MCC;the Marylebone Cricket Club;1.0
+ICC;The International Cricket Council;1.0
+DRS;the Umpire Decision Review System;1.0
+DRS;the drag reduction system;1.0
+MTV;The music video;1.0
+MTV;MTV viewers;1.0
+MTV;The video;1.0
+MTV;their own videos;1.0
+MTV;the video;1.0
+MTV;a new music title;1.0
+MTV;MTV 's Total Request;1.0
+MTV;the music video;1.0
+UHF;his film;1.0
+SOW;the Scottish Office;1.0
+JGO;the Jupiter Ganymede Orbiter;1.0
+JIMO;Jupiter 's moons;1.0
+JIMO;( Jupiter Icy Moons Orbiter;1.0
+EJSM;The Europa Jupiter System Mission;1.0
+HOPE;Human Outer Planets Exploration;1.0
+DEWNR;Natural Resources;1.0
+RML;muzzle @-@ loading;1.0
+RML;two rifled muzzle @-@ loading;1.0
+RAA;the Royal Australian Artillery ( RAA;1.0
+NPWS;the National Parks and Wildlife Service ( NPWS;1.0
+BAS;the British Antarctic Survey;1.0
+BAS;a BAS survey party;1.0
+BAS;the austral summer;1.0
+USAS;the United States Antarctic Service;1.0
+SPUI;the first single @-@ point urban interchange;1.0
+BKI;BKI Inc.;1.0
+PLOS;PLOS ONE;1.0
+IVPP;Vertebrate Paleontology;1.0
+AMNH;Mark Norell;1.0
+AMNH;Natural History;1.0
+AOL;author Ted Leonsis;1.0
+DS;"a new "" drum skin";1.0
+PCG;the Patent Compliance Group;1.0
+PCG;false patent claims;1.0
+PNA;the Palestinian National Authority;1.0
+PCBS;the Palestinian Central Bureau;1.0
+DRC;the Democratic Republic;1.0
+CRE;Racial Equality;1.0
+BANES;North East Somerset;1.0
+NES;North East Somerset;1.0
+BEA;the Belgian Entertainment Association;1.0
+FIMI;the Federazione Industria Musicale Italiana;1.0
+PTC;the PTC 's criticism;1.0
+PTC;The Parents Television Council;1.0
+UPN;the UPN network;1.0
+RMM;RMM manager Ralph Mercado;1.0
+BCE;cultural exchanges;1.0
+ASD;equine anterior segment;1.0
+ASD;the abnormal development;1.0
+PCA;both Professional Cricketers ' Association;1.0
+NRR;Points , NRR = Net run rate;1.0
+USA;some areas;1.0
+USA;self @-@ assurance;1.0
+USA;the United States;1.0
+USA;000 such animals;1.0
+USA;South America;1.0
+USA;USA All;1.0
+MSC;the Memorial Student Center;1.0
+NPS;the National Park Service ( NPS;1.0
+FHWA;The Federal Highway Administration ( FHWA;1.0
+GCSE;Secondary Education;1.0
+JTWC;the Joint Typhoon Warning Center;1.0
+JTWC;the winds;1.0
+JTWC;Tropical Cyclone;1.0
+JTWC;the Joint Typhoon Warning Center ( JTWC;1.0
+PSP;PlayStation Portable;1.0
+PSP;The PSP port;1.0
+PSP;the PlayStation Store;1.0
+PSP;the PlayStation Portable;1.0
+PSP;a similar port;1.0
+AI;AI and information technology;1.0
+AI;the game 's artificial intelligence;1.0
+AI;Artificial Intelligence;1.0
+AI;artificial intelligence;1.0
+SP;Spirit Points;1.0
+RPG;previous Tales games;1.0
+RPG;Patrick Gann;1.0
+TV;the voices;1.0
+TV;the TV or video games;1.0
+TV;the voice;1.0
+CVA;a Company Voluntary Arrangement;1.0
+OMH;OMH Media;1.0
+IOC;The International Olympic Committee;1.0
+IOC;the International Olympic Committee;1.0
+IOC;an official complaint;1.0
+IPC;the International Paralympic Committee;1.0
+IPC;The International Paralympic Committee;1.0
+PASO;the Pan American Sports Organization;1.0
+OCA;the Olympic Council;1.0
+EOC;the European Olympic Committees;1.0
+ODA;the Olympic Development Authority;1.0
+SOC;the Spanish Olympic Committee;1.0
+IBC;the International Broadcast Centre;1.0
+MPC;the Main Press Centre;1.0
+OTC;the Olympic Training Center;1.0
+APC;the Americas Paralympic Committee;1.0
+BPC;the Brazilian Paralympic Committee;1.0
+BRT;Bus Rapid Transit ( BRT ) system;1.0
+SSH;Secondary State Highway 8E;1.0
+SSH;Secondary State Highway 1K;1.0
+LSM;Linear Synchronous Motor ( LSM ) technology;1.0
+EP;a digital extended play;1.0
+EP;an extended play;1.0
+EP;an Extended Play;1.0
+PVC;a black PVC catsuit;1.0
+BET;Earth Tour;1.0
+SAS;the SAS agreement;1.0
+SAS;Scandinavian Airlines System;1.0
+DNL;Det Norske;1.0
+DDL;Det Danske;1.0
+SAFE;Sterling Airways;1.0
+MD;the McDonnell Douglas MD @-@;1.0
+CCM;CCM Magazine;1.0
+NL;the National League;1.0
+NL;the National League ( NL ) wild card;1.0
+NL;a National League ( NL ) pennant;1.0
+NL;the National League 's ( NL ) Rookie;1.0
+NL;the National League 's ( NL ) Co @-@;1.0
+CBC;the Canadian Broadcasting Corporation;1.0
+SNU;The Somali National University ( SNU;1.0
+MU;Mogadishu University;1.0
+MU;the non @-@ governmental Mogadishu University;1.0
+SRC;the Supreme Revolutionary Council;1.0
+UNITAF;the alliance;1.0
+ICU;the Islamic Courts Union;1.0
+TFG;the first permanent central government;1.0
+TFG;The Transitional Federal Government;1.0
+TFG;The new Transitional Federal Government;1.0
+SFA;the Somali Film Agency;1.0
+ABPD;Associação Brasileira dos Produtores de Discos;1.0
+AU;2 @.@ 8 astronomical units;1.0
+AU;the astronomical unit;1.0
+ESO;the European Southern Observatory;1.0
+MSHD;the Michigan State Highway Department;1.0
+AASHO;State Highway Officials;1.0
+AASHTO;State Highway Officials;1.0
+BL;Business Loop;1.0
+BS;Business Spur;1.0
+CCTV;CCTV cameras;1.0
+ATP;The proceeds;1.0
+ATP;the ATP Tour;1.0
+ATP;ATP titles;1.0
+ATP;several top players;1.0
+ATP;ATP 1000 tournaments;1.0
+ATP;Tennis Professionals;1.0
+WTA;the ATP;1.0
+WTA;WTA tour;1.0
+SABR;( Sneak Attack;1.0
+ACE;Chinese eSports;1.0
+ACE;an accumulated cyclone energy ( ACE ) rating;1.0
+ACE;ACE 's Steve Cooke;1.0
+ACE;= Accumulated Cyclone Energy;1.0
+ITCZ;the Intertropical Convergence Zone;1.0
+CFC;Framestore CFC;1.0
+EEF;the Egyptian Expeditionary Force;1.0
+ADMS;Medical Services;1.0
+RFU;the Rugby Football Union;1.0
+RFU;The Rugby Football Union;1.0
+BPD;Schmoke and Baltimore Police Department ( BPD;1.0
+NAACP;Colored People;1.0
+JMA;the Japan Meteorological Agency;1.0
+TCFA;a tropical cyclone formation alert;1.0
+TUTT;a tropical upper tropospheric trough;1.0
+CPHC;the Central Pacific Hurricane Center;1.0
+USPS;a USPS poll;1.0
+IGN;IGN 's Todd Gilchrist;1.0
+DCNR;Natural Resources;1.0
+CPL;the Central Pennsylvania Lumber Company;1.0
+NMR;129Xe nuclear magnetic resonance ( NMR ) spectroscopy;1.0
+MAC;a minimum alveolar concentration;1.0
+WADA;the World Anti Doping Agency;1.0
+MRI;magnetic resonance imaging;1.0
+WIMP;massive particles;1.0
+MEMS;microelectromechanical systems;1.0
+UCLA;UCLA Center;1.0
+UCLA;UCLA 's Center;1.0
+UCLA;Los Angeles;1.0
+II;Pope Innocent III;1.0
+CCC;the Civilian Conservation Corps;1.0
+IIFA;the International Indian Film Academy Awards;1.0
+USAT;the United States Army;1.0
+USAT;USAT El Sol;1.0
+SS;Security Service;1.0
+SS;Sicherheitspolizei ( SiPo;1.0
+SS;four sister ships;1.0
+GRT;6 @,@ 008 gross register tons;1.0
+GRT;604 gross register tons;1.0
+USSB;the United States Shipping Board;1.0
+NOTS;the Naval Overseas Transportation Service;1.0
+IWW;The Industrial Workers;1.0
+ASR;alkali – silica reaction;1.0
+RLI;the Rhodesian Light Infantry ( RLI;1.0
+RR;the Rhodesia Regiment;1.0
+MAG;an MAG gunner;1.0
+BSAP;the British South Africa Police;1.0
+SIA;an Indian domestic airline;1.0
+SIA;Singapore Airlines;1.0
+JV;a joint venture;1.0
+FDI;49 percent foreign direct investment;1.0
+OTP;over 90 percent;1.0
+CEO;commercial officer;1.0
+CEO;the chief executive officer;1.0
+CCO;the chief commercial officer;1.0
+CCO;commercial officer;1.0
+NSS;a Norwegian state enterprise;1.0
+NOK;000 Norwegian krone;1.0
+NSB;newsagent 's shops;1.0
+NSB;a new building;1.0
+PALGN;PALGN 's Adam Ghiggino;1.0
+ERA;a 1 @.@ 77 earned run average ( ERA;1.0
+ERA;a 2 @.@ 66 earned run average ( ERA;1.0
+SDP;the Social Democratic Party;1.0
+IDS;Istrian Democratic Assembly;1.0
+NPR;National Public Radio @-@ affiliate;1.0
+BFI;the British Film Institute 's ( BFI 's ) Screenonline;1.0
+RPC;31 @.@ 2 lb ) RPC / 12 propellant charge;1.0
+TBSA;burn areas;1.0
+TBSA;total body surface area;1.0
+AIF;the Australian Imperial Force;1.0
+CMF;the Citizen Military Forces;1.0
+OBI;the Our Boys Institute;1.0
+WAC;the Western Athletic Conference;1.0
+ECU;East Carolina;1.0
+DNA;mitochondrial DNA analysis;1.0
+DNA;DNA analysis;1.0
+HIV;an HIV infection;1.0
+HIV;Feline immunodeficiency virus;1.0
+HIV;HIV infection;1.0
+HIV;herpes simplex virus;1.0
+CITES;Endangered Species;1.0
+USFWS;the United States Fish and Wildlife Service;1.0
+VIP;a VIP invitation;1.0
+UEFA;a UEFA Fair Play award;1.0
+UEFA;UEFA Fair Play Award;1.0
+UEFA;UEFA Euro;1.0
+MOBA;a multiplayer online battle arena;1.0
+MOBA;multiplayer online battle arena;1.0
+MP;mana points;1.0
+DOTA;an opposing trademark;1.0
+VR;virtual reality;1.0
+MMR;""" matchmaking rating";1.0
+SDK;Source 2 software development kit;1.0
+ESL;The Electronic Sports League;1.0
+CNET;CNET News;1.0
+MBA;Business Administration;1.0
+KFC;Kentucky Fried Chicken;1.0
+ASP;honorary Assistant Superintendent;1.0
+PSH;Primary State Highway;1.0
+NYPL;Penn League;1.0
+CRJ;Bombardier Canadair Regional Jet CRJ;1.0
+CVR;the cockpit voice recorder;1.0
+FAA;the airport authority;1.0
+FAA;the Federal Aviation Administration;1.0
+NTSB;the National Transportation Safety Board;1.0
+INC;the Indian National Congress;1.0
+FBS;FBS football season;1.0
+SEC;the Southeastern Conference;1.0
+SEC;the SEC Championship;1.0
+SEC;South Carolina;1.0
+ESPNU;Spring practice;1.0
+FCS;the Football Championship Subdivision;1.0
+FWAA;the Football Writers Association;1.0
+AIDS;AIDS discrimination;1.0
+AIDS;all statements;1.0
+AIDS;anonymous sex;1.0
+TRUE;the reverse;1.0
+TNA;Total Nonstop Action Wrestling;1.0
+WWE;( WCW / WWE;1.0
+WWE;World Wrestling Entertainment;1.0
+WWE;fellow WWE wrestler;1.0
+WCW;World Championship Wrestling;1.0
+WCW;( WCW / WWE;1.0
+WWF;World Championship Wrestling;1.0
+WWF;( WCW / WWE;1.0
+WWF;the World Wrestling Federation;1.0
+OMEGA;Modern Extreme Grappling Arts;1.0
+SCW;SCW Heavyweight Championship;1.0
+SCW;Southern Championship Wrestling;1.0
+PWG;Pro Wrestling Guerrilla;1.0
+LED;LCD displays;1.0
+LED;a LED display;1.0
+LED;light @-@ emitting diode ( LED ) technology;1.0
+LCD;LCD displays;1.0
+RCN;the Royal Canadian Navy;1.0
+HMCS;her sister;1.0
+HMCS;HMS Calcutta;1.0
+RP;8 × RP @-@ 3 rocket projectiles;1.0
+CAD;a CAD drawing;1.0
+CAD;Italian concept artist;1.0
+NLF;PAVN / NLF forces;1.0
+NLF;the National Liberation Front;1.0
+PLAF;the People 's Liberation Armed Forces;1.0
+NDH;Zrakoplovstvo Nezavisne Države Hrvatske;1.0
+NDH;Nezavisna Država Hrvatska;1.0
+ZNDH;Zrakoplovstvo Nezavisne Države Hrvatske;1.0
+KPJ;Komunistička partija Jugoslavije;1.0
+GABA;glutamic acid;1.0
+AL;the upstart American League;1.0
+AL;the American League;1.0
+PCL;the Pacific Coast League;1.0
+DL;the 15 @-@ day disabled list;1.0
+HNC;the High National Council ( HNC;1.0
+NSC;the NSC staffer;1.0
+NSC;the National Salvation Council;1.0
+AFC;the Armed Forces Council;1.0
+AFC;the AFC Cup;1.0
+CIA;the Culinary Institute;1.0
+CIA;a CIA informant;1.0
+CIA;= = = CIA involvement theory;1.0
+CIA;Central Intelligence Agency ( CIA ) director George Tenet;1.0
+CIA;A CIA informant;1.0
+IAAF;Athletics Federations;1.0
+IAAF;the International Amateur Athletic Federation;1.0
+FAT;any time;1.0
+JP;""" Polow da Don "" Jones , Jason "" JP "" Perry";1.0
+MEF;the III Marine Expeditionary Force ( III MEF;1.0
+PVA;the People 's Volunteer Army;1.0
+DRV;the Democratic Republic;1.0
+BLT;the designated Battalion Landing Team;1.0
+MEU;the 15th Marine Expeditionary Unit;1.0
+UNOSOM;a United Nations;1.0
+DAG;a directed graph;1.0
+DAG;a directed acyclic graph;1.0
+DAG;Any directed graph;1.0
+DAG;a finite directed graph;1.0
+DAG;Any undirected graph;1.0
+DAG;a given directed graph;1.0
+DGA;""" digitally generated animation";1.0
+CG;computer graphics;1.0
+AVID;visual displays;1.0
+AVRE;a modified Armoured Vehicle Royal Engineers ( AVRE ) tank;1.0
+RAC;Royal Armoured Corps;1.0
+RA;"the "" restricted area arc";1.0
+RA;Royal Artillery;1.0
+RA;"the "" restricted area";1.0
+RE;Royal Engineers;1.0
+RAMC;Royal Army Medical Corps ( RAMC;1.0
+RAMC;the Royal Army Medical Corps ( RAMC;1.0
+RMP;Royal Military Police;1.0
+RASC;Royal Army Service Corps;1.0
+REME;Royal Electrical;1.0
+REME;Mechanical Engineers;1.0
+TRL;Total Request;1.0
+NME;NME 's Elios Therepio;1.0
+AQHA;the first American Quarter Horse Association;1.0
+TIME;the episode;1.0
+LSD;the LSD sequences;1.0
+HMC;The T30 Howitzer Motor Carriage;1.0
+HEAT;a high explosive anti @-@ tank ( HEAT ) shell;1.0
+AIR;Abbey Road Studios;1.0
+PCR;polymerase chain reaction;1.0
+IIF;the Internal Improvement Fund;1.0
+EAA;the Everglades Agricultural Area;1.0
+WCA;Water Conservation Areas;1.0
+DCPA;the Dade County Port Authority;1.0
+LAX;LAX airports;1.0
+FCC;the Federal Communications Commission;1.0
+KTLA;Los Angeles;1.0
+WNYW;New York;1.0
+CFS;the Country Fire Service;1.0
+SES;the State Emergency Service;1.0
+CAMP;the Central American Mission Partners ( CAMP;1.0
+RER;the rough endoplasmic reticulum;1.0
+ANA;anti @-@ nuclear antibodies;1.0
+NOR;nucleolar organizer regions;1.0
+RNA;ribosome assembly;1.0
+DFC;the dense fibrillar component;1.0
+GC;the granular component;1.0
+FC;the dense fibrillar component;1.0
+PML;promyelocytic leukaemia;1.0
+CB;Cajal bodies;1.0
+CB;coiled bodies;1.0
+SMN;motor neuron;1.0
+GDP;guanosine diphosphate;1.0
+NASA;NASA scientists;1.0
+ESA;the European Space Agency;1.0
+ESA;Endangered Species Act;1.0
+AGORA;the <unk> Gravity Optical and Radar Analysis;1.0
+HBOI;The Harbor Branch Oceanographic Institution;1.0
+SAT;SAT total score;1.0
+LEED;Environmental Design;1.0
+FAU;two Florida Atlantic University Research Parks;1.0
+AT;The Askew Tower ( AT;1.0
+HEC;the Higher Education Complex;1.0
+NACDA;Collegiate Directors;1.0
+FIU;Florida International;1.0
+UVA;University Village Apartments;1.0
+UVA;Innovation Village Apartments;1.0
+IVA;the Innovation Village Apartments;1.0
+IVA;Innovation Village Apartments;1.0
+STS;Space Shuttle Discovery;1.0
+STS;Space Shuttle Atlantis;1.0
+USACE;the U.S. Army Corps;1.0
+ANZAC;the Australian and New Zealand Army Corps;1.0
+CCU;the Communist Centre Union;1.0
+NIH;the National Institutes;1.0
+HPV;human papillomavirus;1.0
+APA;A recent American Psychological Association;1.0
+EEC;the European Economic Community;1.0
+EEC;Every latex condom;1.0
+EEC;The EEC countries;1.0
+FDA;FDA approval;1.0
+STD;STD transmission;1.0
+FOCA;Formula One constructors;1.0
+FOCA;The Formula One Constructors ' Association;1.0
+FOCA;the Formula One Constructors ' Association;1.0
+NCAP;the European New Car Assessment Programme;1.0
+NCAP;The European New Car Assessment Programme;1.0
+BUF;the British Union;1.0
+GPCA;the Grand Prix Constructors ' Association ( GPCA;1.0
+FISA;its sporting arm;1.0
+KERS;the Kinetic Energy Recovery System;1.0
+WMSC;the World Motor Sports Council;1.0
+FOTA;their acceptance;1.0
+CARS;( Competitive Automotive Regulatory System;1.0
+HADR;disaster response;1.0
+HADR;humanitarian aid;1.0
+CGW;the Chicago Great Western Railway;1.0
+NW;North Western;1.0
+NW;North Western Railway;1.0
+WRU;the Welsh Rugby Union;1.0
+COSVN;South Vietnam;1.0
+PAVN;PAVN attacks;1.0
+PAVN;017 PAVN and NLF troops;1.0
+PAVN;( Project Vesuvius;1.0
+MACV;the US Military Assistance Command;1.0
+USAF;the South Vietnamese Air Force;1.0
+USAF;Southeast Asia;1.0
+BHU;Banaras Hindu University;1.0
+CHS;the Central Hindu School;1.0
+CBSE;Secondary Education;1.0
+ICSE;Secondary Education;1.0
+USD;the significant damage;1.0
+RSK;Serbian Krajina;1.0
+NEA;Northern Australia;1.0
+NEA;North @-@ Eastern Area Command;1.0
+USAAF;the United States Army Air Forces;1.0
+SWPA;South West Pacific Area Command;1.0
+PDR;the Peripheral Distributor Road;1.0
+WAG;the Welsh Assembly Government;1.0
+ICE;Civil Engineers;1.0
+TRA;Trunk Road;1.0
+TRA;the two Trunk Road Agents;1.0
+IGF;the 2008 Independent Games Festival ( IGF;1.0
+GDC;the Game Developers Conference;1.0
+IR;International Rescue;1.0
+APF;an APF production;1.0
+APF;the APF productions;1.0
+APF;APF 's earlier productions;1.0
+SF;British Science Fiction;1.0
+RCLCF;the Roy Castle Lung Cancer Foundation;1.0
+AFI;AFI FEST;1.0
+NYU;New York University;1.0
+PACT;Partington Cooperative Transport;1.0
+PACT;public transport;1.0
+FIBA;FIBA 's amendments;1.0
+FAP;( <unk> Aérea Portuguesa;1.0
+SCUMM;Maniac Mansion;1.0
+VGA;superb VGA graphics;1.0
+AAR;( alkali aggregate reactivity;1.0
+PCF;Penetrating Cone Fracture;1.0
+IAU;the International Astronomical Union;1.0
+AGB;the asymptotic giant branch;1.0
+FA;the fourth and final qualifying round;1.0
+FA;The Football Association;1.0
+WCC;the West Coast Conference;1.0
+MLS;Major League Soccer;1.0
+GOUT;George 's Original <unk> Trilogy;1.0
+CPU;a Motorola <unk> central processing unit;1.0
+RRC;the Relief and Rescue Committee;1.0
+MDSHA;the Maryland State Highway Administration;1.0
+NPL;the Northern Premier League;1.0
+MIA;POW / MIA Affairs;1.0
+PAC;all the contenders;1.0
+CC;Carson City;1.0
+RCT;the 442nd Regimental Combat Team;1.0
+BT;Bacillus thuringiensis;1.0
+LW;Locomotor Winter;1.0
+AAO;the American Academy;1.0
+CNT;Cantiere Navale Triestino;1.0
+CMT;Country Music;1.0
+WE;""" Wolverine Excellence";1.0
+WE;Wolverine Excellence;1.0
+NABC;Basketball Coaches;1.0
+TBN;Trinity Broadcasting Network;1.0
+RADA;Dramatic Art;1.0
+OVA;A single original video animation;1.0
+VEI;a Volcanic Explosivity Index;1.0
+RLU;raised leg urination;1.0
+WEC;the Wolf Extermination Committee;1.0
+NWP;the North @-@ Western Provinces;1.0
